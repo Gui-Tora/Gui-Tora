@@ -1,42 +1,73 @@
 <div align="center">
-  <h1>Hi, I'm Gui-Tora 🐅</h1>
-  <p><b>Telecommunications Engineering Student & Senior-Level Full Stack Developer.</b></p>
-  <p>Coding since age 12. Bridging the gap between rigorous engineering principles and modern web architectures.</p>
+  <a href="https://github.com/Gui-Tora">
+    <img
+      src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=39FF14&background=00000000&center=true&vCenter=true&width=435&lines=Gui_Tora+(+%E8%99%8E+);Software+Engineer;Full+Stack+%2B+3D+Logic;Control+over+Abstraction"
+      alt="Typing SVG"
+    />
+  </a>
 </div>
 
----
+<br />
 
-### ⛩️ Philosophy & Approach
+<h3>💻 <code>system_config.ts</code></h3>
 
-My approach to software development is defined by **precision and control**. While I utilize modern tools, I reject the "black box" mentality of relying solely on high-level abstractions without understanding the underlying mechanics.
+<pre><code>const GuiTora_Profile = {
+  role: "Software Engineer / Telecom Engineering Student",
+  architecture: "Hybrid (Web + 3D)",
 
-* **Engineered vs. Assembled:** I prioritize building performant, scalable custom solutions over relying on restrictive low-code platforms.
-* **AI as an Accelerator:** I use LLMs as junior implementation assistants to speed up scaffolding and boilerplate, ensuring the core logic and architecture remain strictly human-controlled.
-* **The Hybrid Edge:** My background in Telecom Engineering allows me to approach web development with a deeper understanding of networks, data flow, and optimization.
+  philosophy: {
+    core: "Control over Abstraction",
+    approach: "Strict Logic &gt; Low-Code wrappers",
+    ai_usage: "Manager of implementation, not architect of logic"
+  },
 
----
+  stack: {
+    backend: ["Node.js (Deep Dive)", "Next.js (App Router)", "Shopify API"],
+    engineering: ["Unity", "Unreal Engine 5", "Blender Scripting"],
+    languages: ["TypeScript", "JavaScript", "C#", "GLSL"]
+  },
 
-### 🛠️ Technical Arsenal
+  current_focus: "Migrating legacy apps to scalable Next.js environments"
+};
 
-**🌐 Core Backend & Web Architecture**
-* **Node.js Deep Dive:** Expertise beyond frameworks—streams, buffers, and performance optimization.
-* **Next.js (App Router):** Architecting complex server-side rendered applications and APIs.
-* **E-commerce Integration:** Advanced custom Shopify API implementations, moving beyond standard themes.
+export default GuiTora_Profile;
+</code></pre>
 
-**🧊 3D Visualization & Engineering Logic**
-* **Engines & Tools:** Unity, Unreal Engine 5, Blender (Python scripting for automation).
-* **Integration:** Connecting heavy 3D computations with lightweight web interfaces (Three.js/React Three Fiber).
-* **Simulation:** applying complex math and physics logic to interactive environments.
+<br />
 
----
+<h3>🛠️ Active Modules</h3>
 
-### 🔭 Current Focus Scope
-
-1.  **Legacy Migration:** Refactoring constrained environments into modern, scalable Node/Next.js micro-architectures.
-2.  **AI-Driven Logic:** Developing recommendation algorithms that sit on top of existing e-commerce platforms.
-3.  **3D Web Configurators:** Building bridges between CAD/Engineering models and user-facing web browsers.
-
----
 <div align="center">
-  <small><i>"Control the code, don't just vibe with it."</i></small>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
+</div>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&amp;logo=blender&amp;logoColor=white" alt="Blender" />
+  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&amp;logo=unity&amp;logoColor=white" alt="Unity" />
+  <img src="https://img.shields.io/badge/Unreal-313131?style=for-the-badge&amp;logo=unrealengine&amp;logoColor=white" alt="Unreal Engine" />
+</div>
+
+<br />
+
+<h3>📊 Network &amp; Code Metrics</h3>
+
+<div align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Gui-Tora&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117&amp;count_private=true"
+    alt="Gui-Tora Stats"
+  />
+</div>
+
+<div align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gui-Tora&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0d1117"
+    alt="Top Langs"
+  />
+</div>
+
+<br />
+<div align="center">
+  <code>process.exit(0);</code>
 </div>
